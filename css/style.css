@@ -177,8 +177,8 @@ img {
 }
 
 .me-image {
-    width: 320px;
-    height: 320px;
+    width: 280px;
+    height: 280px;
 
     object-fit: cover;
 
@@ -334,6 +334,19 @@ img {
 
 .card-body {
     background-color: white;
+}
+
+.card {
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.12);
+
+    transition: all 0.25s ease;
 }
 
 /* TABLES */
