@@ -470,20 +470,24 @@ ul li {
 }
 
 .project-gallery {
-    margin-top: 30px;
+    max-width: 850px;
+    margin: 30px auto;
 }
 
 .project-gallery img {
+    display: block;
     width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
     border-radius: 10px;
     border: 1px solid #ddd;
-    margin-bottom: 20px;
     transition: transform 0.2s ease;
 }
 
 .project-gallery img:hover {
     transform: scale(1.02);
 }
+
 
 .code-image {
     background: #f8f9fa;
@@ -506,4 +510,23 @@ ul li {
     font-size: 1.1rem;
     color: #555;
     margin-bottom: 25px;
+}
+
+.project-card {
+    height: 100%;
+}
+
+.project-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card .btn {
+    margin-top: auto;
+}
+
+.card-img-top {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
 }
