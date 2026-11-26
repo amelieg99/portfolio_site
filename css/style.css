@@ -305,10 +305,10 @@ img {
         padding: 15px;
     }
 }
+
+.content-box {
+    width: 100%;
 }
-
-
-
 /* PROJECT CARDS */
 
 .card {
