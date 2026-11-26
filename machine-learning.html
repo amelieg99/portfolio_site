@@ -1,12 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Java Chat Application</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Amelie Gierasik
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skills.html">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cv.html">CV</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
 <main class="container py-5">
 
     <section class="content-box">
 
-        <h1>Machine Learning Project</h1>
+        <h1>Machine Learning Sentiment Analysis System</h1>
 
         <p>
-            A machine learning project completed as part of my Artificial
-            Intelligence and Machine Learning studies.
+            Artificial Intelligence and Machine Learning project completed as
+            part of CS21002. The aim was to develop a machine learning model 
+            capable of classifying IMDb movie reviews as either positive or
+            negative using natural language processing techniques.
         </p>
 
     </section>
@@ -16,8 +90,16 @@
         <h2>Project Overview</h2>
 
         <p>
-            The aim of this project was to investigate machine learning
-            techniques and evaluate model performance using real data.
+            This project explored how machine learning can be used to analyse
+            written reviews and automatically identify sentiment. The system
+            was trained using the IMDb movie review dataset containing
+            50,000 labelled reviews and was designed to classify reviews as
+            positive or negative based on their language and context.
+        </p>
+
+        <p>
+            Alongside a search-based AI solution for Tetris, my primary focus
+            was the machine learning component of the assignment.
         </p>
 
     </section>
@@ -27,9 +109,23 @@
         <h2>Technologies Used</h2>
 
         <ul>
+
             <li>Python</li>
-            <li>Machine Learning Libraries</li>
-            <li>Data Analysis Tools</li>
+
+            <li>Pandas</li>
+
+            <li>Scikit-Learn</li>
+
+            <li>Regular Expressions</li>
+
+            <li>TF-IDF Vectorisation</li>
+
+            <li>Logistic Regression</li>
+
+            <li>GridSearchCV</li>
+
+            <li>Jupyter Notebook</li>
+
         </ul>
 
     </section>
@@ -39,11 +135,101 @@
         <h2>My Contributions</h2>
 
         <ul>
-            <li>Prepared and cleaned datasets.</li>
-            <li>Trained and evaluated machine learning models.</li>
-            <li>Analysed performance metrics.</li>
-            <li>Documented project findings.</li>
+
+            <li>
+                Implemented text preprocessing and review cleaning.
+            </li>
+
+            <li>
+                Developed the TF-IDF feature extraction pipeline.
+            </li>
+
+            <li>
+                Trained and evaluated a Logistic Regression classifier.
+            </li>
+
+            <li>
+                Performed hyperparameter optimisation using GridSearchCV.
+            </li>
+
+            <li>
+                Analysed model performance using precision, recall,
+                accuracy and F1-score metrics.
+            </li>
+
+            <li>
+                Contributed to the machine learning section of the
+                project report and evaluation.
+            </li>
+
         </ul>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>Implementation Process</h2>
+
+        <ol>
+
+            <li>
+                Load and inspect the IMDb review dataset.
+            </li>
+
+            <li>
+                Clean review text by converting to lowercase and
+                removing punctuation and non-alphabetic characters.
+            </li>
+
+            <li>
+                Transform reviews into numerical features using
+                TF-IDF vectorisation.
+            </li>
+
+            <li>
+                Split the dataset into training and testing sets.
+            </li>
+
+            <li>
+                Train a Logistic Regression classifier.
+            </li>
+
+            <li>
+                Evaluate performance on unseen test data.
+            </li>
+
+            <li>
+                Optimise hyperparameters using Grid Search with
+                cross-validation.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>Results</h2>
+
+        <p>
+            The final sentiment classification model achieved
+            approximately 90% accuracy when classifying unseen IMDb
+            reviews.
+        </p>
+
+        <ul>
+
+            <li>Accuracy: 0.90</li>
+            <li>F1 Score: 0.90</li>
+            <li>Precision: Up to 0.91</li>
+            <li>Recall: Up to 0.91</li>
+
+        </ul>
+
+        <p>
+            Results demonstrated strong and balanced performance across
+            both positive and negative sentiment classes.
+        </p>
 
     </section>
 
@@ -52,22 +238,53 @@
         <h2>Challenges & Skills Developed</h2>
 
         <p>
-            This project strengthened my understanding of data analysis,
-            machine learning workflows and technical problem solving. I also
-            developed experience interpreting results and evaluating model
-            performance.
+            A key challenge was ensuring that the model could recognise
+            sentiment in context rather than simply detecting individual
+            keywords. This required exploring text preprocessing methods
+            and understanding how feature extraction techniques such as
+            TF-IDF influence model performance.
+        </p>
+
+        <p>
+            Through this project I developed practical experience with
+            machine learning workflows, natural language processing,
+            model evaluation, feature engineering and data preparation.
         </p>
 
     </section>
 
     <section class="content-box">
 
-        <h2>Project Gallery</h2>
+        <h2>Implementation</h2>
 
-        <img src="images/ml-project-screenshot.png"
-             class="img-fluid rounded"
-             alt="Machine Learning Project">
+        <p>
+            The machine learning solution was implemented using
+            Python, TF-IDF feature extraction and Logistic
+            Regression classification.
+        </p>
+
+        <div class="project-gallery">
+
+            <img src="images/machine-learning1.png"
+                class="code-image"
+                alt="Machine Learning Code">
+
+            <img src="images/machine-learning2.png"
+                class="code-image"
+                alt="Machine Learning Pipeline">
+
+        </div>
 
     </section>
+    </main>
 
-</main>
+<footer class="text-center py-3">
+
+    <p>&copy; 2026 - Amelie Gierasik</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

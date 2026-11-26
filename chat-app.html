@@ -1,3 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Java Chat Application</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Amelie Gierasik
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skills.html">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cv.html">CV</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
 <main class="container py-5">
 
     <section class="content-box">
@@ -5,8 +77,11 @@
         <h1>Java Chat Application</h1>
 
         <p>
-            A multi-user chat application developed in Java as part of a
-            collaborative software development project.
+            Team software engineering project completed as part of
+            CS12002. The aim of the project was to develop a
+            self-contained messaging application that emulated the
+            functionality of modern chat platforms using appropriate
+            data structures and object-oriented design principles.
         </p>
 
     </section>
@@ -16,23 +91,28 @@
         <h2>Project Overview</h2>
 
         <p>
-            This project involved developing a chat application that allowed
-            users to communicate, manage accounts and store application data.
-            The project was completed as part of a team and followed key
-            software engineering principles including planning, implementation,
-            testing and debugging.
+            The application was developed as a graphical user interface
+            (GUI) and included functionality for managing chats,
+            contacts and user profiles. Users could create new chats,
+            search messages by keyword, edit contact information,
+            sort contacts, save and load application data, and navigate
+            between conversations using an intuitive interface.
         </p>
 
     </section>
 
     <section class="content-box">
 
-        <h2>Technologies Used</h2>
+        <h2>Technologies & Data Structures</h2>
 
         <ul>
             <li>Java</li>
-            <li>Git</li>
+            <li>Java Swing GUI</li>
+            <li>GitHub</li>
             <li>Object-Oriented Programming</li>
+            <li>Array Lists</li>
+            <li>Queues</li>
+            <li>Sets</li>
         </ul>
 
     </section>
@@ -41,36 +121,115 @@
 
         <h2>My Contributions</h2>
 
+        <p>
+            I contributed to the design of the program structure and
+            class architecture during the planning phase.
+        </p>
+
         <ul>
-            <li>Implemented application features.</li>
-            <li>Tested and debugged functionality.</li>
-            <li>Contributed to software design decisions.</li>
-            <li>Worked collaboratively within the development team.</li>
+
+            <li>
+                Designed components of the initial system structure
+                and data model.
+            </li>
+
+            <li>
+                Implemented the Search functionality, allowing users
+                to search messages by keyword and navigate directly
+                to matching conversations.
+            </li>
+
+            <li>
+                Contributed to the Save/Load system used to persist
+                user data and conversations across sessions.
+            </li>
+
+            <li>
+                Implemented the initialisation of the Profile,
+                Contact, Message and Chat classes.
+            </li>
+
+            <li>
+                Produced the statement regarding the use of AI tools
+                within the project documentation.
+            </li>
+
         </ul>
 
     </section>
 
     <section class="content-box">
 
-        <h2>Challenges & Skills Developed</h2>
+        <h2>Key Features</h2>
+
+        <ul>
+            <li>Graphical user interface developed in Java.</li>
+            <li>User profile management.</li>
+            <li>Contact management with sorting options.</li>
+            <li>Keyword-based message search.</li>
+            <li>Creation of new chats.</li>
+            <li>Deletion of chats and individual messages.</li>
+            <li>Three save and load slots.</li>
+            <li>Input validation and duplicate prevention.</li>
+            <li>Automatically generated message IDs and timestamps.</li>
+        </ul>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>Challenges & Lessons Learned</h2>
 
         <p>
-            One challenge was maintaining reliable user data and application
-            behaviour while implementing new functionality. Through this
-            project I developed my skills in object-oriented programming,
-            debugging, testing and collaborative software development.
+            One of the most challenging aspects of the project was
+            developing a reliable save and load system. The feature
+            initially produced multiple run-time errors and required
+            several redesigns before a stable solution was achieved.
+        </p>
+
+        <p>
+            Working within a team also provided valuable experience
+            using version control, dividing development tasks,
+            integrating separate components and resolving issues
+            collaboratively under time constraints.
         </p>
 
     </section>
 
     <section class="content-box">
 
-        <h2>Project Gallery</h2>
+        <h2>Application Screenshots</h2>
 
-        <img src="images/chat-app-screenshot1.png"
-             class="img-fluid rounded"
-             alt="Chat Application Screenshot">
+        <div class="project-gallery">
+
+            <h4>Landing Page</h4>
+            <img src="images/landing-page.png" alt="Landing Page">
+
+            <h4>Chat Interface</h4>
+            <img src="images/chat-page.png" alt="Chat Page">
+
+            <h4>Contact Management</h4>
+            <img src="images/contact-page.png" alt="Contacts">
+
+            <h4>Search Functionality</h4>
+            <img src="images/search-page.png" alt="Search Page">
+
+            <h4>Save and Load System</h4>
+            <img src="images/save-load-page.png" alt="Save Load Page">
+
+        </div>
 
     </section>
 
 </main>
+
+<footer class="text-center py-3">
+
+    <p>&copy; 2026 - Amelie Gierasik</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
